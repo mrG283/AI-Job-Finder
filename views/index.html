@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Job Finder</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>AI Job Finder </h1>
+        <p>Provide your resume, select your job preferences, and get AI-matched jobs with application links.</p>
+
+        <form id="analysis-form">
+            <div class="input-section">
+                <div class="input-group resume-area">
+                    <label for="resume-file">Upload Resume (.pdf, .docx, .txt)</label>
+                    <input type="file" id="resume-file" name="resumeFile" accept=".pdf,.docx,.txt,.md">
+                    
+                    <p class="separator">OR</p>
+                    
+                    <label for="resume-input">Paste Resume Text</label>
+                    <textarea id="resume-input" name="resumeText" rows="10" placeholder="Paste your full resume here..."></textarea>
+                </div>
+
+                <div class="input-group">
+                    <label for="job-preferences">Select Your Job Preferences</label>
+                    <select id="job-preferences" name="jobPreferences" multiple>
+                        <option value="Software Engineer">Software Engineer</option>
+                        <option value="Data Analyst">Data Analyst</option>
+                        <option value="Project Manager">Project Manager</option>
+                        <option value="UX/UI Designer">UX/UI Designer</option>
+                        <option value="DevOps Engineer">DevOps Engineer</option>
+                        <option value="Product Manager">Product Manager</option>
+                        <option value="Marketing Manager">Marketing Manager</option>
+                    </select>
+                    <small>Hold Ctrl/Cmd to select multiple.</small>
+                </div>
+            </div>
+
+            <button type="submit" id="analyze-btn">Find & Analyze Jobs</button>
+        </form>
+
+        <div id="results-container">
+            <h2>Your Job Matches</h2>
+            <div id="loader" class="hidden"></div>
+            <div id="report-output">
+                </div>
+        </div>
+    </div>
+
+    <script src="/js/script.js"></script>
+</body>
+</html>
